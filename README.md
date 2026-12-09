@@ -16,7 +16,7 @@ This repository contains reusable operating prompts designed for use with GPT Wo
 
 | Prompt | What it does |
 |---|---|
-| [Complete LinkedIn Lead Analysis & Relationship-to-Pitch Strategy](prompts/linkedin-new-lead-analysis-and-conversion.md) | A reusable command for each new lead. Reviews the full conversation, researches the prospect and company, assesses buying potential and evidence-backed opportunities, then recommends a relationship-first next message without sending it. |
+| [Complete LinkedIn Lead Analysis & Relationship-to-Pitch Strategy](prompts/linkedin-new-lead-analysis-and-conversion.md) | A reusable command for each new lead. Reviews the full conversation, researches the prospect and company, assesses buying potential and evidence-backed opportunities, then recommends a concise, natural, relationship-first next message tied to the prospect's actual reply, without forced questions or sending it. |
 
 ### Feed engagement and authority building
 
