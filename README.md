@@ -12,6 +12,12 @@ This repository contains reusable operating prompts designed for use with GPT Wo
 |---|---|
 | [LinkedIn Connection Outreach Execution](prompts/linkedin-connection-outreach-execution.md) | Guides GPT Work through a prospect list in Google Sheets, verifies LinkedIn profiles and invitation status, sends authorized connection requests, and records the actual send date in the correct spreadsheet row. |
 
+### Lead research and relationship development
+
+| Prompt | What it does |
+|---|---|
+| [Complete LinkedIn Lead Analysis & Relationship-to-Pitch Strategy](prompts/linkedin-new-lead-analysis-and-conversion.md) | A reusable command for each new lead. Reviews the full conversation, researches the prospect and company, assesses buying potential and evidence-backed opportunities, then recommends a relationship-first next message without sending it. |
+
 ### Feed engagement and authority building
 
 | Prompt | What it does |
@@ -44,7 +50,8 @@ Linkedin-Prompts/
 ├── README.md
 └── prompts/
     ├── linkedin-connection-outreach-execution.md
-    └── linkedin-feed-research-and-thoughtful-commenting.md
+    ├── linkedin-feed-research-and-thoughtful-commenting.md
+    └── linkedin-new-lead-analysis-and-conversion.md
 ```
 
 ## Adding future prompts
