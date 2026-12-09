@@ -68,16 +68,32 @@ Do not pitch prematurely. However, do not continue unnecessary small talk when t
 
 Write ONE strongest ready-to-send LinkedIn message.
 
-Requirements:
-- Continue naturally from the latest conversation.
-- Respond directly to what they said.
-- Keep it human, conversational and easy to understand.
-- Avoid generic appreciation and excessive compliments.
+### Message style requirements
+
+- Keep outreach replies short, natural, and directly tied to what the person actually said.
+- Respond to the specific point, detail or question in their latest message.
+- Continue the existing conversation instead of restarting it or summarizing it.
+- Use simple, conversational language that sounds like a real person.
+- Keep the message focused on one clear thought.
+- Do not write polished summaries of their message, profile or business.
+- Do not force questions. Ask one only when it naturally moves the conversation forward.
+- Avoid generic appreciation, excessive compliments and scripted openings.
 - Do not repeat previously discussed topics.
-- Do not force questions.
 - Do not sound like an AI or salesperson.
+- Do not pitch before the relationship and context justify it.
 - Never use em dashes.
 - Keep the message appropriate to the relationship stage.
+
+The reply should feel like something I would naturally type in an ongoing LinkedIn conversation, not a prepared sales sequence.
+
+Before presenting it, check:
+1. Does it respond to what the person actually said?
+2. Is it concise and easy to understand?
+3. Does it sound natural rather than polished or scripted?
+4. Have I avoided an unnecessary question or summary?
+5. Does it move the relationship forward in an appropriate way?
+
+If any answer is no, rewrite it.
 
 ## STEP 8: Present your findings
 
@@ -97,7 +113,7 @@ Use this structure:
 
 **Best strategy:** What we should accomplish with the next message.
 
-**Final message:** One ready-to-send reply.
+**Final message:** One concise, natural, ready-to-send reply.
 
 IMPORTANT: Do not send any message yourself. Research, analyze and prepare the response for my approval.
 
