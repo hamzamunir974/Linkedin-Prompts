@@ -1,8 +1,8 @@
 # LinkedIn Prompts
 
-A growing, practical library of prompts for LinkedIn prospecting, relationship-building, outreach execution, and workflow management.
+A growing, practical library of prompts for LinkedIn prospecting, relationship-building, feed engagement, outreach execution, and workflow management.
 
-This repository is maintained as a collection of reusable prompts. New prompts will be added over time, with the README and repository overview updated to reflect the collection as it grows.
+This repository contains reusable operating prompts designed for use with GPT Work and an authenticated browser. New prompts will be added over time, with this index and repository structure kept in sync.
 
 ## Prompt library
 
@@ -12,21 +12,30 @@ This repository is maintained as a collection of reusable prompts. New prompts w
 |---|---|
 | [LinkedIn Connection Outreach Execution](prompts/linkedin-connection-outreach-execution.md) | Guides GPT Work through a prospect list in Google Sheets, verifies LinkedIn profiles and invitation status, sends authorized connection requests, and records the actual send date in the correct spreadsheet row. |
 
+### Feed engagement and authority building
+
+| Prompt | What it does |
+|---|---|
+| [LinkedIn Feed Research & Thoughtful Commenting](prompts/linkedin-feed-research-and-thoughtful-commenting.md) | Analyzes the user's LinkedIn profile, researches relevant industries and ICP, prioritizes verified US-based connections and prospects, evaluates supplied feed tabs, and publishes substantive comments without generic praise or em dashes. Includes a daily target of 10–15 quality comments, with verification and reporting. |
+
 ## How to use
 
 1. Open the prompt file you need.
 2. Copy its contents into GPT Work.
-3. Provide the required inputs, such as your Google Sheets URL, target number, and any account-specific instructions.
-4. Review the task scope and ensure the connected browser and relevant accounts are authenticated.
-5. Ask GPT Work to execute the task and verify its completion report and any spreadsheet changes.
+3. Provide the required inputs, such as your LinkedIn profile/feed tabs, Google Sheets URL, target number, or account-specific instructions.
+4. Ensure the relevant accounts are authenticated in the connected browser.
+5. Specify whether GPT Work should draft only or publish actions you have authorized.
+6. Review its completion report and verify consequential actions.
 
 ## Important usage notes
 
 - Prompts are operating instructions, not a guarantee that a platform will permit a particular action.
 - Always use LinkedIn and other services within their current terms, limits, and security controls.
 - Never bypass CAPTCHA, identity checks, rate limits, or account restrictions.
-- Verify consequential actions and data changes rather than relying solely on an agent's completion summary.
+- Do not force low-quality engagement to meet a numeric target.
+- Verify consequential actions rather than relying solely on an agent's completion summary.
 - Keep private prospect data, credentials, and sensitive account information out of public prompt files.
+- A daily workflow instruction does not itself create a background schedule. Configure a supported scheduled task separately if recurring execution is required.
 
 ## Repository structure
 
@@ -34,7 +43,8 @@ This repository is maintained as a collection of reusable prompts. New prompts w
 Linkedin-Prompts/
 ├── README.md
 └── prompts/
-    └── linkedin-connection-outreach-execution.md
+    ├── linkedin-connection-outreach-execution.md
+    └── linkedin-feed-research-and-thoughtful-commenting.md
 ```
 
 ## Adding future prompts
@@ -43,9 +53,9 @@ When a new prompt is added:
 
 1. Give the file a clear, descriptive, lowercase, hyphen-separated name.
 2. Place it in the most relevant folder (or create a category folder when needed).
-3. Add it to the prompt library table with a concise, accurate description.
+3. Add it to the appropriate section of the prompt library table with a concise, accurate description.
 4. Update the repository structure section if the folder or file layout changes.
-5. Keep this README focused on what is actually present in the repository.
+5. Keep this README focused on files that actually exist in the repository.
 
 ## Contributions and improvements
 
