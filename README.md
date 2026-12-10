@@ -30,6 +30,12 @@ This repository contains reusable prompts designed for GPT Work and authenticate
 |---|---|
 | [Lead Generation & Business Development](prompts/lead-generation-and-business-development.md) | Covers profile and ICP research, independent prospect discovery, LinkedIn connections and comments, InMail outreach, Upwork opportunity research, relationship management, and one central six-tab Google Sheets tracker. Includes an exclusion check for prospects already followed by people from Intelithic Solutions or Digital Qrew. |
 
+### Custom development and job networking
+
+| Prompt | What it does |
+|---|---|
+| [Custom Development Prospecting & US Job Networking](prompts/custom-development-us-prospecting-and-job-networking.md) | A separate-profile workflow for researching US B2B SaaS, software and technology prospects through Sales Navigator, identifying relevant employment contacts, writing individualized connection notes, sending up to 20 authorized requests daily, and tracking client and job pipelines in one Google Sheets workbook. |
+
 ## How to use
 
 1. Open the prompt file you need.
