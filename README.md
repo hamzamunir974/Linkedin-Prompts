@@ -2,7 +2,7 @@
 
 A growing, practical library of prompts for LinkedIn prospecting, relationship-building, feed engagement, outreach execution, and workflow management.
 
-This repository contains reusable operating prompts designed for use with GPT Work and an authenticated browser. New prompts will be added over time, with this index and repository structure kept in sync.
+This repository contains reusable prompts designed for GPT Work and authenticated browser workflows. New prompts will be added over time, with this index and repository structure kept in sync.
 
 ## Prompt library
 
@@ -16,7 +16,7 @@ This repository contains reusable operating prompts designed for use with GPT Wo
 
 | Prompt | What it does |
 |---|---|
-| [Complete LinkedIn Lead Analysis & Relationship-to-Pitch Strategy](prompts/linkedin-new-lead-analysis-and-conversion.md) | A reusable command for each new lead. Reviews the full conversation, researches the prospect and company, assesses buying potential and evidence-backed opportunities, then recommends a concise, natural, relationship-first next message tied to the prospect's actual reply, without forced questions or sending it. |
+| [Complete LinkedIn Lead Analysis & Relationship-to-Pitch Strategy](prompts/linkedin-new-lead-analysis-and-conversion.md) | A reusable command for each new lead. Reviews the full conversation, researches the prospect and company, assesses buying potential and evidence-backed opportunities, then recommends a concise, natural, relationship-first next message without forced questions or sending it. |
 
 ### Feed engagement and authority building
 
@@ -24,13 +24,19 @@ This repository contains reusable operating prompts designed for use with GPT Wo
 |---|---|
 | [LinkedIn Feed Research & Thoughtful Commenting](prompts/linkedin-feed-research-and-thoughtful-commenting.md) | Analyzes the user's LinkedIn profile, researches relevant industries and ICP, prioritizes verified US-based connections and prospects, evaluates supplied feed tabs, and publishes substantive comments without generic praise or em dashes. Includes a daily target of 10–15 quality comments, with verification and reporting. |
 
+### End-to-end lead generation
+
+| Prompt | What it does |
+|---|---|
+| [Lead Generation & Business Development](prompts/lead-generation-and-business-development.md) | Covers profile and ICP research, independent prospect discovery, LinkedIn connections and comments, InMail outreach, Upwork opportunity research, relationship management, and one central six-tab Google Sheets tracker. Includes an exclusion check for prospects already followed by people from Intelithic Solutions or Digital Qrew. |
+
 ## How to use
 
 1. Open the prompt file you need.
 2. Copy its contents into GPT Work.
 3. Provide the required inputs, such as your LinkedIn profile/feed tabs, Google Sheets URL, target number, or account-specific instructions.
 4. Ensure the relevant accounts are authenticated in the connected browser.
-5. Specify whether GPT Work should draft only or publish actions you have authorized.
+5. Review and approve the ICP and targeting strategy before large-scale outreach.
 6. Review its completion report and verify consequential actions.
 
 ## Important usage notes
@@ -49,6 +55,7 @@ This repository contains reusable operating prompts designed for use with GPT Wo
 Linkedin-Prompts/
 ├── README.md
 └── prompts/
+    ├── lead-generation-and-business-development.md
     ├── linkedin-connection-outreach-execution.md
     ├── linkedin-feed-research-and-thoughtful-commenting.md
     └── linkedin-new-lead-analysis-and-conversion.md
