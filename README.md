@@ -8,6 +8,7 @@ A growing library of reusable prompts for LinkedIn prospecting, relationship bui
 |---|---|
 | [Connection Request Sender](prompts/connection-request-sender.md) | Send connections from an existing Google Sheet and record verified invitation dates. |
 | [LinkedIn Commenter](prompts/linkedin-commenter.md) | Research your ICP and relevant US feed posts, publish 10 to 15 thoughtful comments when appropriate, and build authority without generic praise. |
+| [First Message Sender](prompts/first-message-sender.md) | Send personalized first messages only to verified ICP prospects who accepted within the last seven days and have never been contacted; record verified sends in Google Sheets. |
 | [New Lead Message Writer](prompts/new-lead-message-writer.md) | Research a single prospect, their company and conversation, then draft a relationship-first reply and recommend a direction toward a potential pitch. Does not send. |
 | [Inbox and Follow-Up Manager](prompts/inbox-and-follow-up-manager.md) | Review qualified prospect conversations, respond to new replies, assess older threads after at least seven days, send only authorized personalized messages, and update Google Sheets. |
 | [Complete Outreach Manager](prompts/complete-outreach-manager.md) | Run the full generic workflow: ICP research, prospect discovery, connections, comments, InMail, Upwork research and a central six-tab tracker, including existing company-network exclusion checks. |
@@ -18,6 +19,7 @@ A growing library of reusable prompts for LinkedIn prospecting, relationship bui
 - **Find new people:** Use Developer Client and Job Outreach for a custom development profile, or Complete Outreach Manager for a profile-specific full workflow.
 - **Send connections from a sheet:** Use Connection Request Sender.
 - **Build reach and authority:** Use LinkedIn Commenter.
+- **Start conversations with recently accepted ICP connections:** Use First Message Sender.
 - **Work on one prospect conversation:** Use New Lead Message Writer.
 - **Manage the entire prospect inbox:** Use Inbox and Follow-Up Manager.
 
@@ -46,6 +48,7 @@ Linkedin-Prompts/
 └── prompts/
     ├── connection-request-sender.md
     ├── linkedin-commenter.md
+    ├── first-message-sender.md
     ├── new-lead-message-writer.md
     ├── inbox-and-follow-up-manager.md
     ├── complete-outreach-manager.md
