@@ -1,60 +1,110 @@
 # LinkedIn Prompts
 
-A growing library of reusable prompts for LinkedIn prospecting, relationship building, feed engagement and outreach management.
+A modular collection of 33 specialist prompts for LinkedIn prospecting, outreach, content, sales and pipeline management.
 
-## Choose the prompt you need
+## Start here
 
-| Prompt | When to use it |
+1. Give your AI agent the repository and ask it to read [AGENTS.md](AGENTS.md) first.
+2. The [agent registry](agents.json) maps task names to prompt files, categories and operating modes.
+3. Provide the correct LinkedIn account/profile, approved ICP, target geography, authorized Google Sheet and relevant tabs or sources.
+4. Choose a specialist below, or request a coordinated workflow. The runtime must support any agent creation, browser actions or integrations you want to use.
+
+Example starter instruction:
+
+```text
+Read AGENTS.md and agents.json in this repository.
+Identify the right specialists for my task. Read their complete prompt files.
+Use one agent per selected role if supported, otherwise run roles sequentially.
+Ask for missing inputs. Do not send, post or change records without authorization.
+Return evidence, actual results, tracker updates and the next recommended step.
+```
+
+## Agent library
+
+### Setup and planning
+
+| Agent | Purpose |
 |---|---|
-| [Connection Request Sender](prompts/connection-request-sender.md) | Send connections from an existing Google Sheet and record verified invitation dates. |
-| [LinkedIn Commenter](prompts/linkedin-commenter.md) | Research your ICP and relevant US feed posts, publish 10 to 15 thoughtful comments when appropriate, and build authority without generic praise. |
-| [First Message Sender](prompts/first-message-sender.md) | Send personalized first messages only to verified ICP prospects who accepted within the last seven days and have never been contacted; record verified sends in Google Sheets. |
-| [New Lead Message Writer](prompts/new-lead-message-writer.md) | Research a single prospect, their company and conversation, then draft a relationship-first reply and recommend a direction toward a potential pitch. Does not send. |
-| [Inbox and Follow-Up Manager](prompts/inbox-and-follow-up-manager.md) | Review qualified prospect conversations, respond to new replies, assess older threads after at least seven days, send only authorized personalized messages, and update Google Sheets. |
-| [Complete Outreach Manager](prompts/complete-outreach-manager.md) | Run the full generic workflow: ICP research, prospect discovery, connections, comments, InMail, Upwork research and a central six-tab tracker, including existing company-network exclusion checks. |
-| [Developer Client and Job Outreach](prompts/developer-client-and-job-outreach.md) | Find US custom development clients and job contacts through Sales Navigator, send up to 20 authorized personalized connection requests daily, and track both pipelines. |
+| [Profile Auditor](prompts/profile-auditor.md) | Audit and improve an outreach profile before any prospecting. |
+| [ICP Researcher](prompts/icp-researcher.md) | Choose a commercially defensible target market for a particular profile. |
+| [Campaign Planner](prompts/campaign-planner.md) | Choose the next set of tasks based on goals, capacity and pipeline evidence. |
+
+### Prospecting and qualification
+
+| Agent | Purpose |
+|---|---|
+| [Sales Navigator Lead Finder](prompts/sales-navigator-lead-finder.md) | Find and organize verified prospects state by state without sending messages. |
+| [Lead Qualifier](prompts/lead-qualifier.md) | Check whether researched people are genuinely worth contacting. |
+| [Prospect Business Researcher](prompts/prospect-business-researcher.md) | Research a single prospect and their company before outreach or a meeting. |
+| [Website Opportunity Audit](prompts/website-opportunity-audit.md) | Evaluate public website and search or development opportunities for a qualified prospect. |
+| [Upwork Opportunity Researcher](prompts/upwork-opportunity-researcher.md) | Find relevant posted projects and qualify their fit without bypassing marketplace rules. |
+| [Job Opportunity Researcher](prompts/job-opportunity-researcher.md) | Find relevant US jobs or contract opportunities separately from client outreach. |
+
+### Connections and conversations
+
+| Agent | Purpose |
+|---|---|
+| [Connection Note Writer](prompts/connection-note-writer.md) | Draft personalized invitations for qualified leads, without sending. |
+| [Connection Request Sender](prompts/connection-request-sender.md) | Execute authorized invitations from a sheet. |
+| [Connection Status Sync](prompts/connection-status-sync.md) | Reconcile LinkedIn acceptance and invitation states with the existing sheet. |
+| [First Message Sender](prompts/first-message-sender.md) | Send first messages only to verified recent, uncontacted ICP connections. |
+| [Inbox Triage](prompts/inbox-triage.md) | Create a read-only queue of verified prospect conversations that require attention. |
+| [New Lead Message Writer](prompts/new-lead-message-writer.md) | Research one prospect conversation and draft a relationship-building next message. |
+| [Inbox and Follow-Up Manager](prompts/inbox-and-follow-up-manager.md) | Manage new replies and eligible older prospect conversations with authorized sends and tracking. |
+| [InMail Writer and Sender](prompts/inmail-writer-and-sender.md) | Handle selected high-fit InMail opportunities outside the existing connection pipeline. |
+
+### Authority and content
+
+| Agent | Purpose |
+|---|---|
+| [LinkedIn Commenter](prompts/linkedin-commenter.md) | Research relevant feed posts and publish authorized thoughtful comments. |
+| [Content Planner](prompts/content-planner.md) | Plan LinkedIn content that supports authority and attracts the approved ICP. |
+| [Post Writer](prompts/post-writer.md) | Draft a complete LinkedIn post from a chosen angle. |
+| [LinkedIn Post Publisher](prompts/linkedin-post-publisher.md) | Publish a user-approved post and log its verified URL. |
+| [Post Engagement Manager](prompts/post-engagement-manager.md) | Respond thoughtfully to comments on our own LinkedIn posts. |
+| [Content Performance Analyst](prompts/content-performance-analyst.md) | Analyze actual LinkedIn content metrics and improve future content. |
+
+### Sales and meetings
+
+| Agent | Purpose |
+|---|---|
+| [Pipeline Prioritizer](prompts/pipeline-prioritizer.md) | Find the strongest active business opportunities and recommend next actions. |
+| [Meeting Scheduler](prompts/meeting-scheduler.md) | Arrange an agreed meeting without inventing availability or committing prematurely. |
+| [Meeting Prep Agent](prompts/meeting-prep-agent.md) | Prepare for a confirmed sales or discovery call. |
+| [Post-Meeting Manager](prompts/post-meeting-manager.md) | Turn confirmed meeting outcomes into action items and a natural next message. |
+| [Proposal Writer](prompts/proposal-writer.md) | Create a tailored project proposal or scope after a real opportunity is identified. |
+
+### Tracking and quality
+
+| Agent | Purpose |
+|---|---|
+| [Lead Sheet Manager](prompts/lead-sheet-manager.md) | Maintain one accurate, deduplicated outreach tracker across all agents. |
+| [Daily Outreach Reporter](prompts/daily-outreach-reporter.md) | Report verified daily work and identify the next resume point. |
+| [Outreach Quality Reviewer](prompts/outreach-quality-reviewer.md) | Catch weak, generic, duplicate or unauthorized outreach before external execution. |
+
+### Full workflows
+
+| Agent | Purpose |
+|---|---|
+| [Complete Outreach Manager](prompts/complete-outreach-manager.md) | Full workflow for a profile; use only when the user requests broad coordination. |
+| [Developer Client and Job Outreach](prompts/developer-client-and-job-outreach.md) | Profile-specific US custom development client and job networking. |
 
 ## Recommended workflow
 
-- **Find new people:** Use Developer Client and Job Outreach for a custom development profile, or Complete Outreach Manager for a profile-specific full workflow.
-- **Send connections from a sheet:** Use Connection Request Sender.
-- **Build reach and authority:** Use LinkedIn Commenter.
-- **Start conversations with recently accepted ICP connections:** Use First Message Sender.
-- **Work on one prospect conversation:** Use New Lead Message Writer.
-- **Manage the entire prospect inbox:** Use Inbox and Follow-Up Manager.
+1. Profile research and ICP approval.
+2. Prospect sourcing, verification and lead tracking.
+3. Authorized connection requests and connection status reconciliation.
+4. First messages to recent eligible ICP connections only.
+5. Natural inbox conversations and relevant engagement.
+6. Opportunity qualification, meetings and proposals.
+7. Accurate reporting, quality review and campaign optimization.
 
-## How to use
+Use the full-workflow prompts only when broad coordination is requested. The narrow task prompts are preferable for independent agents.
 
-1. Open the prompt you need and copy its contents into ChatGPT.
-2. Provide the appropriate LinkedIn profile or browser tabs, Google Sheet and any account-specific instructions.
-3. Ensure the relevant accounts are authenticated in the connected browser.
-4. Review and approve the ICP and targeting strategy before large-scale outreach.
-5. Review the completion report and verify consequential actions.
+## Important notes
 
-## Important usage notes
-
-- Prompts are operating instructions, not a guarantee that a platform will permit an action.
-- Follow LinkedIn and other services' current terms, limits and security controls. Never bypass CAPTCHA, identity checks, rate limits or account restrictions.
-- Prioritize meaningful, relevant engagement over numeric targets.
-- Verify consequential actions and record only confirmed activity.
-- Keep private prospect data, credentials and sensitive account information out of this public repository.
-- Daily workflow instructions do not create a background schedule. Configure supported scheduled tasks separately if needed.
-
-## Repository structure
-
-```text
-Linkedin-Prompts/
-├── README.md
-└── prompts/
-    ├── connection-request-sender.md
-    ├── linkedin-commenter.md
-    ├── first-message-sender.md
-    ├── new-lead-message-writer.md
-    ├── inbox-and-follow-up-manager.md
-    ├── complete-outreach-manager.md
-    └── developer-client-and-job-outreach.md
-```
-
-## Adding future prompts
-
-Use short, descriptive lowercase filenames separated by hyphens. Add each prompt to the table and update the repository structure. Keep descriptions accurate and make the purpose of each file clear.
+- Always respect platform terms, actual restrictions, consent and available authorization.
+- No forced quotas, duplicate outreach, invented findings, generic messages or unauthorized actions.
+- Store private identifiers and lead data in the user's authorized tracker, not this public repo.
+- A prompt file is an instruction set, not an installed agent or a background automation.
+- To add a prompt, use a short descriptive filename in prompts/, add its entry to agents.json and this index, and update AGENTS.md routing when needed.

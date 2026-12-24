@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "entrypoint": "AGENTS.md",
+  "sharedRules": "AGENTS.md",
+  "agents": [
+    {
+      "id": "profile-auditor",
+      "name": "Profile Auditor",
+      "category": "Setup and planning",
+      "prompt": "prompts/profile-auditor.md",
+      "description": "Audit and improve an outreach profile before any prospecting.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "icp-researcher",
+      "name": "ICP Researcher",
+      "category": "Setup and planning",
+      "prompt": "prompts/icp-researcher.md",
+      "description": "Choose a commercially defensible target market for a particular profile.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "campaign-planner",
+      "name": "Campaign Planner",
+      "category": "Setup and planning",
+      "prompt": "prompts/campaign-planner.md",
+      "description": "Choose the next set of tasks based on goals, capacity and pipeline evidence.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "sales-navigator-lead-finder",
+      "name": "Sales Navigator Lead Finder",
+      "category": "Prospecting and qualification",
+      "prompt": "prompts/sales-navigator-lead-finder.md",
+      "description": "Find and organize verified prospects state by state without sending messages.",
+      "mode": "tracker",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "lead-qualifier",
+      "name": "Lead Qualifier",
+      "category": "Prospecting and qualification",
+      "prompt": "prompts/lead-qualifier.md",
+      "description": "Check whether researched people are genuinely worth contacting.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "prospect-business-researcher",
+      "name": "Prospect Business Researcher",
+      "category": "Prospecting and qualification",
+      "prompt": "prompts/prospect-business-researcher.md",
+      "description": "Research a single prospect and their company before outreach or a meeting.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "website-opportunity-audit",
+      "name": "Website Opportunity Audit",
+      "category": "Prospecting and qualification",
+      "prompt": "prompts/website-opportunity-audit.md",
+      "description": "Evaluate public website and search or development opportunities for a qualified prospect.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "upwork-opportunity-researcher",
+      "name": "Upwork Opportunity Researcher",
+      "category": "Prospecting and qualification",
+      "prompt": "prompts/upwork-opportunity-researcher.md",
+      "description": "Find relevant posted projects and qualify their fit without bypassing marketplace rules.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "job-opportunity-researcher",
+      "name": "Job Opportunity Researcher",
+      "category": "Prospecting and qualification",
+      "prompt": "prompts/job-opportunity-researcher.md",
+      "description": "Find relevant US jobs or contract opportunities separately from client outreach.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "connection-note-writer",
+      "name": "Connection Note Writer",
+      "category": "Connections and conversations",
+      "prompt": "prompts/connection-note-writer.md",
+      "description": "Draft personalized invitations for qualified leads, without sending.",
+      "mode": "draft",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "connection-request-sender",
+      "name": "Connection Request Sender",
+      "category": "Connections and conversations",
+      "prompt": "prompts/connection-request-sender.md",
+      "description": "Execute authorized invitations from a sheet.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "connection-status-sync",
+      "name": "Connection Status Sync",
+      "category": "Connections and conversations",
+      "prompt": "prompts/connection-status-sync.md",
+      "description": "Reconcile LinkedIn acceptance and invitation states with the existing sheet.",
+      "mode": "tracker",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "first-message-sender",
+      "name": "First Message Sender",
+      "category": "Connections and conversations",
+      "prompt": "prompts/first-message-sender.md",
+      "description": "Send first messages only to verified recent, uncontacted ICP connections.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "inbox-triage",
+      "name": "Inbox Triage",
+      "category": "Connections and conversations",
+      "prompt": "prompts/inbox-triage.md",
+      "description": "Create a read-only queue of verified prospect conversations that require attention.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "new-lead-message-writer",
+      "name": "New Lead Message Writer",
+      "category": "Connections and conversations",
+      "prompt": "prompts/new-lead-message-writer.md",
+      "description": "Research one prospect conversation and draft a relationship-building next message.",
+      "mode": "draft",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "inbox-and-follow-up-manager",
+      "name": "Inbox and Follow-Up Manager",
+      "category": "Connections and conversations",
+      "prompt": "prompts/inbox-and-follow-up-manager.md",
+      "description": "Manage new replies and eligible older prospect conversations with authorized sends and tracking.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "inmail-writer-and-sender",
+      "name": "InMail Writer and Sender",
+      "category": "Connections and conversations",
+      "prompt": "prompts/inmail-writer-and-sender.md",
+      "description": "Handle selected high-fit InMail opportunities outside the existing connection pipeline.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "linkedin-commenter",
+      "name": "LinkedIn Commenter",
+      "category": "Authority and content",
+      "prompt": "prompts/linkedin-commenter.md",
+      "description": "Research relevant feed posts and publish authorized thoughtful comments.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "content-planner",
+      "name": "Content Planner",
+      "category": "Authority and content",
+      "prompt": "prompts/content-planner.md",
+      "description": "Plan LinkedIn content that supports authority and attracts the approved ICP.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "post-writer",
+      "name": "Post Writer",
+      "category": "Authority and content",
+      "prompt": "prompts/post-writer.md",
+      "description": "Draft a complete LinkedIn post from a chosen angle.",
+      "mode": "draft",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "linkedin-post-publisher",
+      "name": "LinkedIn Post Publisher",
+      "category": "Authority and content",
+      "prompt": "prompts/linkedin-post-publisher.md",
+      "description": "Publish a user-approved post and log its verified URL.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "post-engagement-manager",
+      "name": "Post Engagement Manager",
+      "category": "Authority and content",
+      "prompt": "prompts/post-engagement-manager.md",
+      "description": "Respond thoughtfully to comments on our own LinkedIn posts.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "content-performance-analyst",
+      "name": "Content Performance Analyst",
+      "category": "Authority and content",
+      "prompt": "prompts/content-performance-analyst.md",
+      "description": "Analyze actual LinkedIn content metrics and improve future content.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "pipeline-prioritizer",
+      "name": "Pipeline Prioritizer",
+      "category": "Sales and meetings",
+      "prompt": "prompts/pipeline-prioritizer.md",
+      "description": "Find the strongest active business opportunities and recommend next actions.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "meeting-scheduler",
+      "name": "Meeting Scheduler",
+      "category": "Sales and meetings",
+      "prompt": "prompts/meeting-scheduler.md",
+      "description": "Arrange an agreed meeting without inventing availability or committing prematurely.",
+      "mode": "execute",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "meeting-prep-agent",
+      "name": "Meeting Prep Agent",
+      "category": "Sales and meetings",
+      "prompt": "prompts/meeting-prep-agent.md",
+      "description": "Prepare for a confirmed sales or discovery call.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "post-meeting-manager",
+      "name": "Post-Meeting Manager",
+      "category": "Sales and meetings",
+      "prompt": "prompts/post-meeting-manager.md",
+      "description": "Turn confirmed meeting outcomes into action items and a natural next message.",
+      "mode": "tracker",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "proposal-writer",
+      "name": "Proposal Writer",
+      "category": "Sales and meetings",
+      "prompt": "prompts/proposal-writer.md",
+      "description": "Create a tailored project proposal or scope after a real opportunity is identified.",
+      "mode": "draft",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "lead-sheet-manager",
+      "name": "Lead Sheet Manager",
+      "category": "Tracking and quality",
+      "prompt": "prompts/lead-sheet-manager.md",
+      "description": "Maintain one accurate, deduplicated outreach tracker across all agents.",
+      "mode": "tracker",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "daily-outreach-reporter",
+      "name": "Daily Outreach Reporter",
+      "category": "Tracking and quality",
+      "prompt": "prompts/daily-outreach-reporter.md",
+      "description": "Report verified daily work and identify the next resume point.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "outreach-quality-reviewer",
+      "name": "Outreach Quality Reviewer",
+      "category": "Tracking and quality",
+      "prompt": "prompts/outreach-quality-reviewer.md",
+      "description": "Catch weak, generic, duplicate or unauthorized outreach before external execution.",
+      "mode": "research",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "complete-outreach-manager",
+      "name": "Complete Outreach Manager",
+      "category": "Full workflows",
+      "prompt": "prompts/complete-outreach-manager.md",
+      "description": "Full workflow for a profile; use only when the user requests broad coordination.",
+      "mode": "orchestrate",
+      "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "developer-client-and-job-outreach",
+      "name": "Developer Client and Job Outreach",
+      "category": "Full workflows",
+      "prompt": "prompts/developer-client-and-job-outreach.md",
+      "description": "Profile-specific US custom development client and job networking.",
+      "mode": "orchestrate",
+      "externalActionsRequireExplicitAuthorization": true
+    }
+  ]
+}
