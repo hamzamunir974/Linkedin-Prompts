@@ -1,6 +1,6 @@
 # LinkedIn Agent Operating Guide
 
-This repository is a modular prompt library. Read this file first, then use agents.json to select the exact task prompt. Each prompt defines a specialized role, not an installed or running service.
+This repository is a modular prompt library. Read this file first, then use agents.json to select the exact task prompt. Each prompt defines a specialized role, not an installed or running service. For daily multi-agent coordination, load [Master LinkedIn Agent](prompts/master-agent.md) after this guide and the registry. It is the sole coordinating role; do not instantiate it recursively.
 
 ## How to operate
 

@@ -1,8 +1,17 @@
 {
-  "version": 1,
+  "version": 2,
   "entrypoint": "AGENTS.md",
   "sharedRules": "AGENTS.md",
   "agents": [
+    {
+      "id": "master-agent",
+      "name": "Master LinkedIn Agent",
+      "category": "Master coordination",
+      "prompt": "prompts/master-agent.md",
+      "description": "Assign daily profile-specific tasks to all relevant specialists, coordinate dependencies, verify work and reconcile one shared workbook.",
+      "mode": "orchestrate",
+      "externalActionsRequireExplicitAuthorization": true
+    },
     {
       "id": "profile-auditor",
       "name": "Profile Auditor",
@@ -300,5 +309,6 @@
       "mode": "orchestrate",
       "externalActionsRequireExplicitAuthorization": true
     }
-  ]
+  ],
+  "masterAgent": "master-agent"
 }

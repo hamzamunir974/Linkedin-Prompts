@@ -1,25 +1,34 @@
 # LinkedIn Prompts
 
-A modular collection of 33 specialist prompts for LinkedIn prospecting, outreach, content, sales and pipeline management.
+A master coordinator plus 33 specialist prompts for LinkedIn prospecting, outreach, content, sales and pipeline management.
 
 ## Start here
 
 1. Give your AI agent the repository and ask it to read [AGENTS.md](AGENTS.md) first.
-2. The [agent registry](agents.json) maps task names to prompt files, categories and operating modes.
-3. Provide the correct LinkedIn account/profile, approved ICP, target geography, authorized Google Sheet and relevant tabs or sources.
-4. Choose a specialist below, or request a coordinated workflow. The runtime must support any agent creation, browser actions or integrations you want to use.
+2. For full daily operations, load the [Master LinkedIn Agent](prompts/master-agent.md). It selects specialists, assigns work and reconciles one shared Google Sheet.
+3. The [agent registry](agents.json) maps task names to prompt files, categories and operating modes.
+4. Provide the correct LinkedIn account/profile, approved ICP, target geography, authorized Google Sheet and relevant tabs or sources.
+5. Choose a specialist below, or request a coordinated workflow. The runtime must support any agent creation, browser actions or integrations you want to use.
 
 Example starter instruction:
 
 ```text
 Read AGENTS.md and agents.json in this repository.
-Identify the right specialists for my task. Read their complete prompt files.
+Load prompts/master-agent.md to manage daily work.
+Identify the right specialists for my profile and tasks. Read their complete prompt files.
+Use one authorized Google Sheet for every selected agent.
 Use one agent per selected role if supported, otherwise run roles sequentially.
 Ask for missing inputs. Do not send, post or change records without authorization.
 Return evidence, actual results, tracker updates and the next recommended step.
 ```
 
 ## Agent library
+
+### Master coordination
+
+| Agent | Purpose |
+|---|---|
+| [Master LinkedIn Agent](prompts/master-agent.md) | Assign profile-specific daily tasks, coordinate all specialists, verify outcomes and maintain one shared Google Sheets workbook. |
 
 ### Setup and planning
 
