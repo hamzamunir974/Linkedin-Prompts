@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "entrypoint": "AGENTS.md",
   "sharedRules": "AGENTS.md",
   "agents": [
@@ -98,7 +98,7 @@
       "name": "Connection Note Writer",
       "category": "Connections and conversations",
       "prompt": "prompts/connection-note-writer.md",
-      "description": "Draft personalized invitations for qualified leads, without sending.",
+      "description": "Draft neutral, personalized relationship-only invitations with no direct or indirect pitching, appreciation or questions.",
       "mode": "draft",
       "externalActionsRequireExplicitAuthorization": true
     },
@@ -107,7 +107,7 @@
       "name": "Connection Request Sender",
       "category": "Connections and conversations",
       "prompt": "prompts/connection-request-sender.md",
-      "description": "Execute authorized invitations from a sheet.",
+      "description": "Execute authorized invitations only after strict relationship-only note review; verify and track sends.",
       "mode": "execute",
       "externalActionsRequireExplicitAuthorization": true
     },
@@ -287,7 +287,7 @@
       "name": "Outreach Quality Reviewer",
       "category": "Tracking and quality",
       "prompt": "prompts/outreach-quality-reviewer.md",
-      "description": "Catch weak, generic, duplicate or unauthorized outreach before external execution.",
+      "description": "Reject unauthorized, duplicate, generic, sales-oriented or appreciative connection notes and other low-quality outreach.",
       "mode": "research",
       "externalActionsRequireExplicitAuthorization": true
     },
@@ -310,5 +310,15 @@
       "externalActionsRequireExplicitAuthorization": true
     }
   ],
-  "masterAgent": "master-agent"
+  "masterAgent": "master-agent",
+  "connectionNotePolicy": {
+    "purpose": "relationship-building only",
+    "maxCharacters": 200,
+    "noPitch": true,
+    "noAppreciation": true,
+    "noQuestions": true,
+    "noServiceMention": true,
+    "requireExactNoteReviewBeforeSend": true,
+    "sharedRules": "AGENTS.md"
+  }
 }

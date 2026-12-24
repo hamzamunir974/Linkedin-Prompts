@@ -1,5 +1,13 @@
 # COMMAND: COMPLETE LINKEDIN LEAD ANALYSIS & RELATIONSHIP-TO-PITCH STRATEGY
 
+## Mandatory relationship-first rule
+
+For LinkedIn connection notes, the only purpose is to establish a genuine professional connection. Never pitch, directly or indirectly, mention our services or capabilities, identify the person's business problems, offer an audit, suggest a solution or growth opportunity, ask a question, request a meeting, ask for collaboration or use any appreciation, compliment, admiration, praise or flattery. A note is not a miniature sales message. Research may establish a neutral, specific professional topic or reason to connect, but must never be recited as a profile summary or converted into a selling angle. Apply this to client and employment invitations, even if a saved or approved template contains conflicting wording.
+
+First messages after acceptance are also relationship-building only, with no appreciation, profile summary, forced question, pitch or disguised offer. In established conversations and formally requested proposals, discuss services only when the prospect's actual expressed interest, need and relationship stage justify it. Comments add useful ideas, never praise or pitch. Never use em dashes, "stuck with me", "stood out to me", "I noticed", "I saw your recent post", "I admire", "impressed", "curious", "great work" or equivalent scripted language in relationship-building outreach. A simple greeting is optional; "Would love to connect here on LinkedIn." is permitted only as a simple connection-note closing, not praise. Do not force it if the user specifies another neutral style.
+
+Before any invitation is sent, reread the exact note and reject it if a reasonable recipient could interpret it as a sales pitch, a compliment, an audit teaser, job solicitation, or a generic networking template. Rewrite with a verified neutral reason to connect. If none can be verified, skip and record the reason. Never bypass this check to meet a target.
+
 I am starting a new prospect conversation.
 
 Use the currently provided LinkedIn profile/conversation tab as the starting point.
@@ -77,7 +85,7 @@ Write ONE strongest ready-to-send LinkedIn message.
 - Keep the message focused on one clear thought.
 - Do not write polished summaries of their message, profile or business.
 - Do not force questions. Ask one only when it naturally moves the conversation forward.
-- Avoid generic appreciation, excessive compliments and scripted openings.
+- Avoid any appreciation, compliments, praise and scripted openings in relationship-building communication.
 - Do not repeat previously discussed topics.
 - Do not sound like an AI or salesperson.
 - Do not pitch before the relationship and context justify it.

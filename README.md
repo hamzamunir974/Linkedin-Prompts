@@ -110,6 +110,10 @@ Return evidence, actual results, tracker updates and the next recommended step.
 
 Use the full-workflow prompts only when broad coordination is requested. The narrow task prompts are preferable for independent agents.
 
+## Mandatory outreach standard
+
+Connection invitations are strictly for professional relationship building. Every note must pass the no-pitch, no-appreciation gate in AGENTS.md and the connection specialist prompts. The master agent must reject disguised offers, compliments, questions, audit teasers and service mentions before sending. First messages are also relationship-only; later sales conversations require genuine prospect interest and appropriate timing.
+
 ## Important notes
 
 - Always respect platform terms, actual restrictions, consent and available authorization.
