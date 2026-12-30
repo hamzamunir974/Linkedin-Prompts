@@ -57,6 +57,7 @@ Return evidence, actual results, tracker updates and the next recommended step.
 | [Connection Request Sender](prompts/connection-request-sender.md) | Execute authorized invitations from a sheet. |
 | [Connection Status Sync](prompts/connection-status-sync.md) | Reconcile LinkedIn acceptance and invitation states with the existing sheet. |
 | [First Message Sender](prompts/first-message-sender.md) | Send first messages only to verified recent, uncontacted ICP connections. |
+| [Ahsan First Msg](prompts/ahsan-first-msg.md) | Research and draft a short, original, privacy-safe first message for Ahsan, with no numerical data in the message. |
 | [Inbox Triage](prompts/inbox-triage.md) | Create a read-only queue of verified prospect conversations that require attention. |
 | [New Lead Message Writer](prompts/new-lead-message-writer.md) | Research one prospect conversation and draft a relationship-building next message. |
 | [Inbox and Follow-Up Manager](prompts/inbox-and-follow-up-manager.md) | Manage new replies and eligible older prospect conversations with authorized sends and tracking. |
