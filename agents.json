@@ -308,6 +308,15 @@
       "description": "Profile-specific US custom development client and job networking.",
       "mode": "orchestrate",
       "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "first-message-research-writer",
+      "name": "First Message Researcher and Writer",
+      "category": "Connections and conversations",
+      "prompt": "prompts/first-message-research-writer.md",
+      "description": "Research an individual prospect deeply and craft one concise, original, conversation-worthy first LinkedIn message without summaries, praise or pitching.",
+      "mode": "draft",
+      "externalActionsRequireExplicitAuthorization": true
     }
   ],
   "masterAgent": "master-agent",
