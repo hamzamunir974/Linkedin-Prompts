@@ -317,6 +317,15 @@
       "description": "Research an individual prospect deeply and craft one concise, original, conversation-worthy first LinkedIn message without summaries, praise or pitching.",
       "mode": "draft",
       "externalActionsRequireExplicitAuthorization": true
+    },
+    {
+      "id": "ahsan-first-msg",
+      "name": "Ahsan First Msg",
+      "category": "Connections and conversations",
+      "prompt": "prompts/ahsan-first-msg.md",
+      "description": "Research a US ICP prospect and write one short, original, privacy-safe first LinkedIn message for Ahsan, normally opening with thanks for connecting and excluding numbers or data from the message.",
+      "mode": "draft",
+      "externalActionsRequireExplicitAuthorization": true
     }
   ],
   "masterAgent": "master-agent",
