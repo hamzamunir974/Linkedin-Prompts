@@ -246,3 +246,12 @@ Report only verified results. Do not claim an action was performed if it was not
 Do not tell prospects what they do. Give them something worth talking about.
 
 Only message recently accepted, previously uncontacted connections who match our ICP. There are no exceptions based on volume targets. Make the conversation feel natural, thoughtful and relevant to the specific person rather than like the beginning of a sales campaign.
+
+
+## Mandatory research-and-writing specialist
+
+Before composing any first message, read and apply [First Message Researcher and Writer](first-message-research-writer.md). That prompt is the source of truth for research depth, angle selection, tone, message quality and output style. Do not fall back to the generic examples below when they conflict with it.
+
+The sender's job is to apply the eligibility and authorization gates, then use the research-led writer to produce a message that feels like a real one-to-one conversation. The message must contain a specific verified anchor and an original thought, not a profile summary, a post recap, generic industry wisdom or appreciation disguised as personalization.
+
+Before sending, inspect the exact draft as the recipient would read it. If it sounds like a LinkedIn content post, a polished lecture, a compliment, a sales segue or a template with the prospect's name swapped in, reject and rewrite it. Prefer a short, natural message that creates a conversational opening. Do not force a question. Do not make every message about SEO, marketing, visibility, websites or business growth.
